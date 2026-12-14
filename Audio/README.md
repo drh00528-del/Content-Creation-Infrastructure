@@ -29,7 +29,7 @@ bash Audio/clean_voice.sh /مسار/مجلد/الصوت
 bash Audio/transcribe_whisper.sh /مسار/ملف_الصوت.wav
 ```
 
-- **Whisper** (MIT) أو **faster-whisper** (MIT) أو **whisper.cpp** (MIT) — كلهم بيطلعوا نص وتوقيتات من الصوت. Whisper بيفهم المصري كويس.
+- **Whisper** (MIT) أو **faster-whisper** (MIT) أو **whisper.cpp** (MIT) — كلهم بيطلعوا نص وتوقيتات من الصوت. بيفهم العربي، والكلام المصري بيتعرف عليه كويس في الغالب، بس لازم تراجع النص بنفسك قبل الحرق.
 - **SubtitleEdit** (MIT) لمراجعة العربي: الهمزات، التاء المربوطة، وتقسيم السطور. بيشتغل على ويندوز بضغطة.
 - **sherpa-onnx** (Apache-2.0) لو عايز نسخة خفيفة تشتغل على أي جهاز.
 

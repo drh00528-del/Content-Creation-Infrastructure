@@ -15,7 +15,7 @@
 
 | الأداة | الرخصة | آخر تحديث | بتعمل إيه | محتاج كارت شاشة؟ |
 |--------|--------|------------|-----------|-------------------|
-| [Whisper](https://github.com/openai/whisper) | MIT | 31 أغسطس 2026 | يسمع الكلام ويطلع نص + توقيتات. بيفهم مصري | مفيد بس مش شرط |
+| [Whisper](https://github.com/openai/whisper) | MIT | 31 أغسطس 2026 | يسمع الكلام ويطلع نص + توقيتات بالعربي | مفيد بس مش شرط |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | MIT | 25 نوفمبر 2026 | نفس Whisper بس أسرع وأخف | مفيد |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | MIT | 11 ديسمبر 2026 | نفس الفكرة، بيشتغل على أي جهاز تقريبًا بدون إعدادات | لأ |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | GPL-3.0 | 13 ديسمبر 2026 | يحوّل النص لصوت سريع وبدون إنترنت | لأ |
