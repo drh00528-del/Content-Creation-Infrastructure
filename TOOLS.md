@@ -40,7 +40,7 @@
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | LGPL-2.1+ (وبعض الأجزاء الاختيارية GPL-2.0+) | 14 ديسمبر 2026 | قلب الشغل كله: قص، وصل، صوت، عناوين، تصدير | لأ |
 | [MoviePy](https://github.com/Zulko/moviepy) | MIT | 26 أغسطس 2026 | تعديل فيديو بالكود، بيشتغل فوق FFmpeg | لأ |
 | [SubtitleEdit](https://github.com/SubtitleEdit/subtitleedit) | MIT | 14 ديسمبر 2026 | تعديل ملفات الترجمة، بيدعم العربي من اليمين للشمال | لأ |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Apache-2.0 | نشط، آخر إصدارات نوفمبر 2025 | توليد فيديو من نص أو من صورة (مش 3D كرتون) | أيوه — التفاصيل تحت |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Apache-2.0 | 21 سبتمبر 2026 | توليد فيديو من نص أو من صورة (مش 3D كرتون) | أيوه — التفاصيل تحت |
 | [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) | GPL-3.0 | 14 ديسمبر 2026 | ترجمة فيديو + دبلجة + عناوين (اختياري، تقيل) | مفيد |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Unlicense (حرة تمامًا) | 13 ديسمبر 2026 | تنزيل فيديو مرجعي للتعلم والمقارنة | لأ |
 
